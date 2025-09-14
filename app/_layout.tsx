@@ -11,10 +11,11 @@ const RootLayout = () => {
         <Stack.Screen name="signup"/>
         <Stack.Screen name="login"/>
         <Stack.Screen name="verify_otp"/>
-        <Stack.Screen name="Registration"/>
-        <Stack.Screen name="Profile"/>
-        
-        
+        <Stack.Screen name="Registration"/> 
+        <Stack.Screen name="Doorstep_req"/>
+        <Stack.Screen name="Doorstep_service"/>
+        <Stack.Screen name="Appoint_ongoing"/>
+
     </Stack>
     <StatusBar backgroundColor='white' style='dark'/>
     </>

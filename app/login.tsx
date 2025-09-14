@@ -14,9 +14,15 @@ const Login = () => {
     router.navigate("/signup")
   };
 
+  // const  onDoctor = () => {
+  //   router.navigate("/Appoint_ongoing");
+  // };
+
   const  onDoctor = () => {
-    router.navigate("/Registration");
+    router.navigate("/Doorstep_service");
   };
+
+
   const [email, setEmail] = useState('');
   const [password,setPassword]=useState('');
 
